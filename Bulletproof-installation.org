@@ -1,12 +1,13 @@
 How to install the addon so that it cannot be uninstalled or disabled? This depends on the OS and Browser
 * Linux
 ** Chromium
-For chromium, add the `ExtensionInstallForceList` in f.ex. `/etc/chromium/policies/managed/safe.json` (can be another name in that directory)
-
+For chromium, add the =ExtensionInstallForceList= in f.ex. =/etc/chromium/policies/managed/safe.json= (can be another file in that directory)
+#+BEGIN_SRC json
 {
     "ExtensionInstallForcelist": [
 	"fiopkogmohpinncfhneadmpkcikmgkgc;https://clients2.google.com/service/update2/crx"
     ]
 }
+#+END_SRC
 ** Firefox
-Download the `.xpi` file by right-clicking it, then "Save as". Then extract to a directory called `{b52acdad-e4a6-44da-afc9-9bd22572db99}` and move this directory to `/usr/lib/firefox-addons/extensions`. This at least disables addon removal. To avoid disabling, see https://addons.mozilla.org/en-US/firefox/addon/force-addon-status/.
+Download the =.xpi= file by right-clicking it, then "Save as". Then extract to a directory called ={b52acdad-e4a6-44da-afc9-9bd22572db99}= and move this directory to =/usr/lib/firefox-addons/extensions=. This at least disables addon removal. To avoid disabling, see https://addons.mozilla.org/en-US/firefox/addon/force-addon-status/.
