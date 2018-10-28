@@ -6,4 +6,4 @@ You can choose between
 - =1=: Moderate YouTube-Search
 - =2=: Strict YouTube-Search
 
-See the file [[https://github.com/serv-inc/safe-search/blob/master/examples/lock_moderate_youtube.json][lock_moderate_youtube.json]] for an example Chromium configuration file. You can save this to =/etc/chromium-browser/policies/managed= to lock this option for all.
+See the file [[https://github.com/serv-inc/safe-search/blob/master/meta/examples/lock_moderate_youtube.json][lock_moderate_youtube.json]] for an example Chromium configuration file. You can save this to =/etc/chromium-browser/policies/managed= to lock this option for all.
