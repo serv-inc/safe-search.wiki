@@ -18,10 +18,10 @@ You can use the new =policies.json= file:
   "policies": {
     "Extensions": {
 	"Install": [
-"https://addons.mozilla.org/firefox/downloads/file/1062137/enforce_safesearch-4.0.1-an+fx.xpi"
+	    "https://addons.mozilla.org/firefox/downloads/latest/sas/",
 	],
 	"Locked": [
-	    "{b52acdad-e4a6-44da-afc9-9bd22572db99}",
+	    "{b52acdad-e4a6-44da-afc9-9bd22572db99}"
 	]
     }
   }
@@ -29,10 +29,26 @@ You can use the new =policies.json= file:
 #+END_SRC
 
 Write this file to your Firefox distribution dir. On Ubuntu with
-Firefox ESR 60.2, this is =/usr/lib/firefox-esr/distribution=. You
-might need to create this.
+Firefox ESR 60.2, this is
+
+#+BEGIN_QUOTE
+/usr/lib/firefox-esr/distribution
+#+END_QUOTE
+You might need to create it.
 ** Windows
 *** Chromium
 Follow the instructions at [[https://support.google.com/chrome/a/answer/187202?hl=en][https://support.google.com/chrome/a/answer/187202?hl=en]], setting the extension update URL to =fiopkogmohpinncfhneadmpkcikmgkgc;https://clients2.google.com/service/update2/crx=. If the =gpedit.msc= step does not find the program, you can follow [[http://www.askvg.com/how-to-enable-group-policy-editor-gpedit-msc-in-windows-7-home-premium-home-basic-and-starter-editions][http://www.askvg.com/how-to-enable-group-policy-editor-gpedit-msc-in-windows-7-home-premium-home-basic-and-starter-editions]].
 *** Firefox
-see Linux solution, change the distribution dir
+see the Linux solution, change the distribution dir. @sfrauenfelder gives the target file as =C:\Program Files\Mozilla Firefox\distribution\policies.json=
+or
+=C:\Program Files (x86)\Mozilla Firefox\distribution\policies.json=.
+
+He also provides the following links
+#+begin_quote
+General overview of customising Firefox with policies:
+https://support.mozilla.org/en-US/products/firefox-enterprise/policies-customization-enterprise/policies-overview-enterprise
+Specifically with policies.json:
+https://support.mozilla.org/en-US/kb/customizing-firefox-using-policiesjson
+See active policies:
+https://support.mozilla.org/en-US/kb/see-active-policies-firefox-enterprise
+#+end_quote
