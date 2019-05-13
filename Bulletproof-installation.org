@@ -45,10 +45,10 @@ or
 
 He also provides the following links
 #+begin_quote
-General overview of customising Firefox with policies:
+- General overview of customising Firefox with policies:
 https://support.mozilla.org/en-US/products/firefox-enterprise/policies-customization-enterprise/policies-overview-enterprise
-Specifically with policies.json:
+- Specifically with policies.json:
 https://support.mozilla.org/en-US/kb/customizing-firefox-using-policiesjson
-See active policies:
+- See active policies:
 https://support.mozilla.org/en-US/kb/see-active-policies-firefox-enterprise
 #+end_quote
