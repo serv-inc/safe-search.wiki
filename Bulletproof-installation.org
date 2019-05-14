@@ -18,7 +18,7 @@ You can use the new =policies.json= file:
   "policies": {
     "Extensions": {
 	"Install": [
-	    "https://addons.mozilla.org/firefox/downloads/latest/sas/",
+	    "https://addons.mozilla.org/firefox/downloads/latest/sas/"
 	],
 	"Locked": [
 	    "{b52acdad-e4a6-44da-afc9-9bd22572db99}"
